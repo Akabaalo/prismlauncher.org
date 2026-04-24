@@ -4,6 +4,10 @@ sidebar:
   order: 4
 ---
 
+:::note[Important - Existing Minecraft Installations]
+Prism Launcher cannot directly use existing Minecraft installations from other launchers or standalone versions. You must move or symlink your existing installation into the Prism Launcher directory. For more information about where Prism Launcher stores your data, see [Data Locations](../data-location).
+:::
+
 To create an instance, simply click on the **Add Instance** button on the top menu bar, or right-click an empty area in the middle of the launcher, and select **Create instance**. You can then either create a new instance by selecting your desired Minecraft version and modloader, or import an existing modpack by selecting a mod platform from the sidebar on the left.
 
 ## Editing an instance
